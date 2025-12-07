@@ -1,0 +1,14 @@
+{
+    "name": "db-setup",
+    "version": "1.0.0",
+    "description": "Database setup scripts for Company Management",
+    "main": "seed.js",
+    "scripts": {
+        "seed": "node seed.js"
+    },
+    "dependencies": {
+        "pg": "^8.11.3",
+        "bcryptjs": "^2.4.3",
+        "dotenv": "^16.3.1"
+    }
+}
