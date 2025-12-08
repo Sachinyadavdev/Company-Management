@@ -4,6 +4,7 @@
     "description": "Database setup scripts for Company Management",
     "main": "seed.js",
     "scripts": {
+        "init": "node init-db.js",
         "seed": "node seed.js"
     },
     "dependencies": {
